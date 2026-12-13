@@ -9,9 +9,9 @@ A source-linked directory of startup accelerators, incubators, residencies, fell
 **[Browse the directory →](DIRECTORY.md)** · [中文](README.zh-CN.md) · [Download data](#use-the-data) · [Contribute](CONTRIBUTING.md)
 
 <!-- STATS:start -->
-**150 programs · 96 networks · 6 program types · 7 region tags**
+**151 programs · 97 networks · 6 program types · 7 region tags**
 
-Source-recorded verification dates: **2026-09-06**. Application status and terms are a research snapshot; check official pages before applying.
+Source-recorded verification dates: **2026-09-06 – 2026-12-13**. Application status and terms are a research snapshot; check official pages before applying.
 
 | Program type | Entries |
 | --- | --- |
@@ -20,7 +20,7 @@ Source-recorded verification dates: **2026-09-06**. Application status and terms
 | Residency | 16 |
 | Fellowship | 16 |
 | Corporate / market access | 16 |
-| Community / education | 43 |
+| Community / education | 44 |
 
 <!-- STATS:end -->
 

@@ -1,0 +1,47 @@
+{
+  "record_type": "program",
+  "id": "creditable-builder-program",
+  "name": "Creditable Builder Program",
+  "name_en": "Creditable Builder Program",
+  "network": "Creditable",
+  "network_en": "Creditable",
+  "facts": {
+    "Program Type": "Builder partnership with a private network and founder education",
+    "Location": "San Francisco, California, United States. Applications accepted worldwide.",
+    "Focus": "Any sector",
+    "Stage": "Any stage, including an idea before incorporation, pre-seed and seed",
+    "Funding / Support": "Funded $200/month AI plan and private network under a proposed 7% equity partnership. Potential $25,000+ in startup credits depends on provider eligibility. The course is free to everyone. No published cash check size or duration.",
+    "Equity / Economic Terms": "Proposed 7% equity in businesses covered by a separate written partnership agreement. Applying creates no equity commitment.",
+    "Official / Must-Have Requirements": "Provide a name, email, project name or working title, a summary of at least 10 characters and consent for review and contact. A deck is optional. Agents need the founder’s authorization.",
+    "Application Status": "Open. No published deadline.",
+    "Website": "https://creditable.vc/",
+    "Application Link": "https://creditable.vc/apply",
+    "Primary Source": "https://creditable.vc/apply; https://creditable.vc/builder-partnership; https://creditable.vc/creditable.json",
+    "Research Confidence": "The public application confirms program support, eligibility and proposed equity. The individual agreement and provider approvals determine actual benefits.",
+    "Last Verified": "2026-12-13"
+  },
+  "categories": {
+    "type": [
+      "Community / education"
+    ],
+    "region": [
+      "Global"
+    ],
+    "stage": [
+      "Pre-company",
+      "Pre-seed",
+      "Seed",
+      "Series A",
+      "Growth"
+    ],
+    "capital": [
+      "Credits / services"
+    ],
+    "attendance": [
+      "Not disclosed"
+    ],
+    "status": [
+      "Open"
+    ]
+  }
+}
