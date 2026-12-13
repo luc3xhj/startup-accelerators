@@ -8,7 +8,7 @@
 
 以下资金与申请信息反映条目中的研究日期，不代表当前正在招生。完整条目保留来源与条款。
 
-**150 个项目**
+**151 个项目**
 
 ## 加速器
 
@@ -159,7 +159,7 @@
 
 ## 社群与创业教育
 
-**43 个项目**
+**44 个项目**
 
 | 项目 | 地区 / 地点 | 资金 / 支持 | 参与方式 | 核验日期 |
 | --- | --- | --- | --- | --- |
@@ -170,6 +170,7 @@
 | [CDL Quantum Stream](<docs/programs/cdl-quantum-stream-aad62356.md>) | Global<br>Multiple CDL sites | No standard investment | Varies by program | 2026-09-06 |
 | [CDL Space Stream](<docs/programs/cdl-space-stream-36620ad1.md>) | Global<br>Multiple CDL sites | No standard investment | Varies by program | 2026-09-06 |
 | [Creative Destruction Lab](<docs/programs/creative-destruction-lab-9eaea54c.md>) | Global<br>17 locations / 10 countries | No standard investment | Varies by program | 2026-09-06 |
+| [Creditable Builder Program](<docs/programs/creditable-builder-program.md>) | Global<br>San Francisco, California, United States. Applications accepted worldwide. | Funded $200/month AI plan and private network under a proposed 7% equity partnership. Potential $25,000+ in startup credits depends on prov… | Not disclosed | 2026-12-13 |
 | [创业邦 星际营 / 创业加速服务](<docs/programs/program-a2d97454.md>) | Asia<br>全国 | 1:1 investor/founder mentoring, fundraising practice, media exposure, industrial connections and DEMO CHINA selection channel; investment i… | Varies by program | 2026-09-06 |
 | [Elemental Excelerator](<docs/programs/elemental-excelerator-dfbce094.md>) | North America, Global<br>US / global | Project / investment support | Varies by program | 2026-09-06 |
 | [First Round PMF Method](<docs/programs/first-round-pmf-method-6216e546.md>) | North America, Global<br>Sonoma, California + follow-up hybrid | US$0; First Round covers housing, food and activities onsite | In person | 2026-09-06 |
